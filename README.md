@@ -16,4 +16,4 @@ Aplicação que consome a API ViaCEP para consulta de endereços a partir do CEP
 2. Abrir no VS Code
 3. Executar o projeto
 
-Aluno: Pedro Lucas
+
